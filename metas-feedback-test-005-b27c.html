@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="strict-origin-when-cross-origin"><title>آزمون موقت فرم متاص</title>
+<style>body{font:16px/1.8 system-ui,sans-serif;background:#f3f8f7;color:#173340;margin:1rem}main{box-sizing:border-box;max-width:36rem;margin:3rem auto;background:white;padding:1.25rem;border:1px solid #baccc7;border-radius:12px}button{font:inherit;padding:.45rem .85rem}</style>
+<main><h1>آزمون موقت فرم متاص</h1><p>این صفحه فقط برای آزمون فنی ۰۰۵ است و نظر مخاطبان را نمی‌گیرد.</p><button id="send" disabled>ارسال پیام ساختگی</button><p id="status" role="status">برای عموم غیرفعال است.</p></main>
+<script>
+(async () => {
+const button=document.querySelector('#send'), status=document.querySelector('#status');
+const address=new URLSearchParams(location.hash.slice(1)).get('to') || '';
+if(location.origin!=='https://metas-cmd.github.io' || !address || !crypto.subtle) return;
+const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(address))), b=>b.toString(16).padStart(2,'0')).join('');
+if(hash!=='ad3b8559caa515899188451e339aa4c755651bffc151c63cfa7103745add5e5e') return;
+history.replaceState(null,'',location.pathname);
+button.disabled=false; status.textContent='آمادهٔ آزمون.';
+button.addEventListener('click',async () => {
+button.disabled=true; status.textContent='در حال آزمون…';
+const fields=new FormData();
+fields.set('message','این نظر ساختگی برای آزمون متاص است. METAS-005-ORIGIN-TEST-B27C');
+fields.set('_subject','[METAS-FEEDBACK] METAS-PL-005 TEST B27C');
+fields.set('_url',location.origin+location.pathname);
+fields.set('article',location.origin+'/production-line-005.html');
+fields.set('reference','METAS-PL-005');
+try {
+ const res=await fetch('https://formsubmit.co/ajax/'+address, {method:'POST',headers:{Accept:'application/json'},body:fields,credentials:'omit',signal:AbortSignal.timeout(20000)});
+ const obj=await res.json();
+ if(/activate|confirm|verify|captcha/i.test(String(obj.message||''))) status.textContent='سرویس هنوز فعال‌سازی یا تأیید می‌خواهد؛ دریافت تأیید نشده است.';
+ else if(res.ok&&(obj.success===true||obj.success==='true')) status.textContent='سرویس درخواست را پذیرفت؛ دریافت در جیمیل باید جدا تأیید شود.';
+ else status.textContent='ارسال تأیید نشد. پاسخ سرویس: '+res.status;
+} catch {status.textContent='پاسخ قابل تأیید دریافت نشد.';}
+},{once:true});
+})().catch(()=>{});
+</script></html>
