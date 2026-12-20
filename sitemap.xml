@@ -103,4 +103,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/production-line-006-en.html"/>
   </url>
   <url><loc>https://metas-cmd.github.io/supply-chain-finance.html</loc></url>
+  <url>
+    <loc>https://metas-cmd.github.io/stock-market-1399-1405.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/stock-market-1399-1405.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/stock-market-1399-1405-en.html"/>
+  </url>
+  <url>
+    <loc>https://metas-cmd.github.io/stock-market-1399-1405-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/stock-market-1399-1405.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/stock-market-1399-1405-en.html"/>
+  </url>
 </urlset>
