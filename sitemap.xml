@@ -113,4 +113,14 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/stock-market-1399-1405.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/stock-market-1399-1405-en.html"/>
   </url>
+  <url>
+    <loc>https://metas-cmd.github.io/stock-market-daily-1405-09-30.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/stock-market-daily-1405-09-30.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/stock-market-daily-1405-09-30-en.html"/>
+  </url>
+  <url>
+    <loc>https://metas-cmd.github.io/stock-market-daily-1405-09-30-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/stock-market-daily-1405-09-30.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/stock-market-daily-1405-09-30-en.html"/>
+  </url>
 </urlset>
