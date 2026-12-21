@@ -133,4 +133,14 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/stock-market-daily-1405-09-30.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/stock-market-daily-1405-09-30-en.html"/>
   </url>
+  <url>
+    <loc>https://metas-cmd.github.io/ai-organizational-memory.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/ai-organizational-memory.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/ai-organizational-memory-en.html"/>
+  </url>
+  <url>
+    <loc>https://metas-cmd.github.io/ai-organizational-memory-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://metas-cmd.github.io/ai-organizational-memory.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metas-cmd.github.io/ai-organizational-memory-en.html"/>
+  </url>
 </urlset>
