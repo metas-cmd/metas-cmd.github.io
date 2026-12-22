@@ -29,6 +29,8 @@ a{color:#064b75;text-decoration:underline;text-underline-offset:3px;overflow-wra
 .home{display:block;width:fit-content;margin:28px auto 10px;padding:12px 28px;background:#123d53;border-radius:9px;color:white;text-decoration:none}
 footer{padding:20px 32px;text-align:center;border-top:1px solid #d1e2e4;color:#425b66;font-size:14px}
 @media(max-width:600px){body{font-size:16px}header,.content{padding:20px 16px}h2{font-size:20px}.tablewrap{font-size:14px}footer{padding:16px}}
+
+.feedback{margin:28px 0;padding:16px;border:1px solid #c8dfe0;background:#f4faf9;border-radius:10px}.feedback h2{margin-top:0}.feedback label{display:block;font-weight:bold}.feedback textarea{font:inherit;width:100%;min-height:130px;padding:12px;border:1px solid #91b9b7;border-radius:7px;resize:vertical;background:#fff;color:#172e3b}.feedback button{font:inherit;font-weight:bold;cursor:pointer;background:#126b68;color:white;border:0;border-radius:8px;padding:9px 22px;margin-top:8px}.feedback button:disabled{opacity:.6;cursor:wait}.feedback textarea:focus-visible,.feedback button:focus-visible{outline:3px solid #bd8a29;outline-offset:2px}.feedback-status{margin:8px 0 0;color:#145850;font-weight:bold}.feedback-status:empty{display:none}
 </style></head>
 <body><article>
 <header><p class="kicker">متاص | مرجع تحلیل اقتصاد و صنعت</p>
@@ -94,6 +96,10 @@ footer{padding:20px 32px;text-align:center;border-top:1px solid #d1e2e4;color:#4
 <ul><li><a href="https://cbi.ir/showitem/37421.aspx">اعلام بانک مرکزی، ۳۰ آذر ۱۴۰۵</a>؛ نشانی درج‌شده در کانال روابط عمومی بانک مرکزی. دسترسی مستقیم از محیط بررسی ممکن نشد.</li>
 <li><a href="https://t.me/s/prcbi1">کانال روابط عمومی بانک مرکزی</a>؛ اطلاعیه رسمی ابلاغ.</li>
 <li><a href="https://dl.iranimpex.com/circular/Data/2026/12/Circular_Msg_40009/Circular_3201_iranimpex-com.pdf">تصویر پنج‌صفحه‌ای شیوه‌نامه ممهور بانک مرکزی، بازنشر ایران ایمپکس</a>؛ هر ۱۲ بند مطالعه شد. فهرست قطعی بنگاه‌های استفاده‌کننده و مبلغ اعتبار تحقق‌یافته در منابع بررسی‌شده احراز نشد.</li></ul>
+<section class="feedback" aria-labelledby="feedback"><h2 id="feedback">نظرخواهی</h2><p>دیدگاه، تجربه اجرایی و پیشنهاد خود را درباره تأمین مالی با ریال دیجیتال با متاص در میان بگذارید. لطفاً از درج اطلاعات محرمانه بنگاه یا پرونده بانکی خودداری کنید.</p><form id="article-feedback" action="https://formspree.io/f/xpprlenq" method="post"><input type="hidden" name="page" value="METAS-DIGITAL-RIAL-20261223"><label for="comment">نظر شما</label><textarea id="comment" name="message" required maxlength="5000" placeholder="دیدگاه یا تجربه شما..."></textarea><button type="submit">ارسال نظر</button><p class="feedback-status" id="feedback-status" role="status" aria-live="polite"></p></form></section>
 <a class="home" href="https://metas-cmd.github.io/">بازگشت به صفحهٔ اصلی متاص</a>
 </div><footer>متاص | مرجع تحلیل اقتصاد و صنعت<br>از خبر تا فهم اثر اقتصادی و تصمیم‌سازی</footer>
-</article></body></html>
+</article><script>
+(()=>{const form=document.getElementById('article-feedback'), status=document.getElementById('feedback-status'), button=form.querySelector('button');form.addEventListener('submit',async e=>{e.preventDefault();button.disabled=true;status.textContent='در حال ارسال…';try{const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Submission failed');form.reset();status.textContent='نظر شما دریافت شد. از همراهی شما سپاسگزاریم.'}catch(err){status.textContent='ارسال نظر انجام نشد. لطفاً پس از بررسی اتصال دوباره تلاش کنید.'}finally{button.disabled=false}})})();
+</script></body></html>
+
